@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.announcement-bar {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 8px;
+  font-size: 12px;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+}
+
+.hero img {
+  width: 100%;
+}
+
+.hero-content {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: white;
+}
+
+.btn {
+  background: black;
+  color: white;
+  padding: 10px 16px;
+  display: inline-block;
+}
+
+/* BRANDS */
+.brands {
+  display: flex;
+  overflow-x: auto;
+  gap: 16px;
+  padding: 16px;
+}
+
+.brands img {
+  height: 40px;
+}
+
+/* PRODUCTS */
+.products {
+  display: flex;
+  gap: 12px;
+  padding: 16px;
+}
+
+.product-card {
+  width: 48%;
+}
+
+.product-card img {
+  width: 100%;
+}
